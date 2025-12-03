@@ -1,0 +1,13 @@
+# Generated scan reports
+shai-hulud-report.txt
+*.txt.bak
+
+# macOS
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
